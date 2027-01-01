@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Atualize o endereço abaixo após publicar no Netlify. -->
-  <url><loc>https://SEU-SITE.netlify.app/</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/ferramentas.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/comece-aqui.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/sobre.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/contato.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/politica-de-privacidade.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/termos-de-uso.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos/ciclagem-do-aquario.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos/plantas-faceis.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos/parametros-da-agua.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos/troca-parcial-de-agua.html</loc></url>
+  <url><loc>https://aquarionapratica.netlify.app/artigos/camaroes-neocaridina.html</loc></url>
 </urlset>

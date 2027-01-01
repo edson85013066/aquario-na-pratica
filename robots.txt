@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Atualize o endereço do sitemap depois de publicar:
-# Sitemap: https://SEU-SITE.netlify.app/sitemap.xml
+Sitemap: https://aquarionapratica.netlify.app/sitemap.xml

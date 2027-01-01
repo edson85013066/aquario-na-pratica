@@ -1,25 +1,21 @@
 # Aquário na Prática
 
-Portal brasileiro de aquarismo com identidade visual verde natural, moderna e profissional.
+Portal brasileiro de aquarismo, feito em HTML, CSS e JavaScript, hospedado no Netlify.
 
-## Tecnologias
-- HTML, CSS e JavaScript puros
-- Hospedagem estática no Netlify
-- Repositório GitHub
+## Conteúdo publicado
+- Página inicial e navegação responsiva.
+- Biblioteca de artigos: ciclagem, plantas, parâmetros da água, TPA e camarões Neocaridina.
+- Guia para montar o primeiro aquário.
+- Calculadoras de volume, TPA, vazão nominal e substrato.
+- Páginas institucionais: sobre, contato, privacidade e termos.
+- Formulário de contato compatível com Netlify Forms.
+- Sitemap e robots.txt com o domínio publicado.
 
-## Publicar no Netlify
-1. Acesse o Netlify e escolha **Add new site** → **Import an existing project**.
-2. Conecte o GitHub e selecione este repositório.
-3. Deixe o comando de build vazio.
-4. Informe `.` (ponto) como diretório de publicação.
-5. Clique em Deploy.
+## Publicação
+O Netlify deve usar a branch `main`, sem comando de build e com diretório de publicação `.`. Cada commit novo no GitHub deve disparar um deploy automático se a integração estiver ativa.
 
-## Antes de divulgar
-- Atualize o sitemap com o endereço definitivo do Netlify.
-- Configure o Google Search Console e envie o sitemap.
-- Revise imagens e confirme os direitos de uso.
-- Publique conteúdo editorial original e completo nas páginas de destino.
-- Crie páginas institucionais completas (sobre, contato, privacidade e termos).
-- Não anuncie como disponíveis ferramentas e artigos que ainda não foram implementados.
+## Imagens
+As fotografias decorativas são carregadas do Unsplash por URLs externas e usadas conforme a Licença Unsplash. A página Sobre inclui links para as fotografias consultadas e para a licença. A disponibilidade das imagens depende do serviço externo.
 
-As fotografias demonstrativas são carregadas do Unsplash e dependem de conexão com a internet.
+## Observações editoriais
+O conteúdo é educativo e não substitui avaliação veterinária nem análise das condições específicas de cada aquário. Revise periodicamente as orientações e as páginas institucionais. A publicação de conteúdo não garante aprovação em programas de publicidade.
